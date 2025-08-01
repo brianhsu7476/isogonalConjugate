@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>等角共軛</title>
+</head>
+<body>
+	<h1>等角共軛</h1>
+	<p>上傳圖片就可以對其進行等角共軛變換囉！</p>
+	<p>1. 輸入要取等角共軛的基底三角形的三個點的座標<br>2. 上傳要進行等角共軛變換的圖片<br>3. 點擊更新預覽基底三角形<br>4. 確認之後按下製作等角共軛（需要跑一陣子）即可獲得等角共軛後的圖片</p>
+	<p>A點座標： x: <input type='number' id='ax' autofocus> ， y (往下遞增): <input type='number' id='ay' autofocus></p>
+	<p>B點座標： x: <input type='number' id='bx' autofocus> ， y (往下遞增): <input type='number' id='by' autofocus></p>
+	<p>C點座標： x: <input type='number' id='cx' autofocus> ， y (往下遞增): <input type='number' id='cy' autofocus></p>
+	<p><input type='file' id='imageInput' accept='image/*'/><br></p>
+	<p><input type='button' value='更新！' onclick='upd()'>
+	<input type='button' value='製作等角共軛！' onclick='inverse()'></p>
+	<p id='text1'></p>
+	<p id='button1'></p>
+	<canvas id='original' hidden></canvas>
+	<canvas id='circle'></canvas>
+	<canvas id='inversion'></canvas>
+	<script src='game.js'></script>
+</body>
+</html>
+
